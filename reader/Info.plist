@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>QuotaReader</string>
+	<key>CFBundleExecutable</key>
+	<string>QuotaReader</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.ai-agent-dashboard.QuotaReader</string>
+	<key>CFBundleName</key>
+	<string>QuotaReader</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>只在看板数据目录写入额度数字和读取时间。</string>
+</dict>
+</plist>

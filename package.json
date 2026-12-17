@@ -1,0 +1,17 @@
+{
+  "name": "ai-agent-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local macOS dashboard for Codex, Gemini and Muse",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:lan": "HOST=0.0.0.0 node server.mjs",
+    "test": "node --test test/*.test.mjs && /usr/bin/python3 -m unittest discover -s test -p 'test_*.py'",
+    "reader": "bash scripts/build-reader.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": "github:zhangcongchen/ai-agent-dashboard"
+}

@@ -1,0 +1,10 @@
+/data/
+/build/
+*.app/
+*.log
+*.sqlite*
+.env*
+access-key.txt
+__pycache__/
+.DS_Store
+node_modules/
